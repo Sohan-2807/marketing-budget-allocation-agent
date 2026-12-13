@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+code/evaluation/traces/
+code/evaluation/sample_*.csv
+*.zip
